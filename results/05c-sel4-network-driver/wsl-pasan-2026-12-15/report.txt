@@ -1,0 +1,97 @@
+# Initial Task (CapDL Initialiser) Details
+
+# IRQ Details
+
+# TCB Details
+	- TCB: 'tcb_device_probe'
+		* IP: 0x200000
+		* SP: 0xffffffe000
+		* IPC Buffer: 0xfffffff000
+		* Priority: 200
+		* CPU Affinity: 0
+		* Bound Objects:
+			-> CSpace: 'cnode_device_probe_root'
+			-> VSpace: 'pud_device_probe'
+			-> IPC Buffer: 'frame_ipcbuf_device_probe'
+			-> Fault Endpoint: 'ep_fault_monitor'
+			-> Scheduling Context: 'sched_context_device_probe'
+			-> Notification: 'ntfn_device_probe'
+
+	- TCB: 'tcb_monitor'
+		* IP: 0x200000
+		* SP: 0xffffffe000
+		* IPC Buffer: 0xfffffff000
+		* Priority: 255
+		* CPU Affinity: 0
+		* Bound Objects:
+			-> VSpace: 'pud_monitor'
+			-> IPC Buffer: 'frame_ipcbuf_monitor'
+			-> CSpace: 'cnode_monitor'
+			-> Scheduling Context: 'sched_context_monitor'
+
+
+# CNode Details
+	- CNode: 'cnode_device_probe'
+		* Slot: 1
+			-> Object: 'ntfn_device_probe'
+			-> Rights: Read
+			-> Badge: 0x0
+		* Slot: 3
+			-> Object: 'pud_device_probe'
+		* Slot: 4
+			-> Object: 'reply_device_probe'
+
+	- CNode: 'cnode_monitor'
+		* Slot: 1
+			-> Object: 'ep_fault_monitor'
+			-> Rights: Read
+			-> Badge: 0x0
+		* Slot: 2
+			-> Object: 'reply_monitor'
+		* Slot: 10
+			-> Object: 'tcb_device_probe'
+
+	- CNode: 'cnode_device_probe_root'
+		* Slot: 0
+			-> Object: 'cnode_device_probe'
+
+
+# Architecture Specific Details
+
+# Kernel Objects Details: ID, Type, Name, Physical Address
+	0 - Page(4 KiB): 'frame_mr_virtio_mmio_000000000' @ 0x00000a000000
+	1 - CNode: 'cnode_device_probe' @ 0x000060000000
+	2 - CNode: 'cnode_monitor' @ 0x000060004000
+	3 - PageTable: 'pud_device_probe' @ 0x000060008000
+	4 - PageTable: 'pud_monitor' @ 0x00006000a000
+	5 - Page(4 KiB): 'frame_device_probe_stack_000000000' @ 0x00006000c000
+	6 - Page(4 KiB): 'frame_device_probe_stack_000000001' @ 0x00006000d000
+	7 - Page(4 KiB): 'frame_elf_device_probe_000000000' @ 0x00006000e000
+	8 - Page(4 KiB): 'frame_elf_device_probe_000000001' @ 0x00006000f000
+	9 - Page(4 KiB): 'frame_elf_monitor_000000000' @ 0x0000602b4000
+	10 - Page(4 KiB): 'frame_elf_monitor_000000001' @ 0x0000602b5000
+	11 - Page(4 KiB): 'frame_elf_monitor_000000002' @ 0x0000602b6000
+	12 - Page(4 KiB): 'frame_elf_monitor_000000003' @ 0x0000602b7000
+	13 - Page(4 KiB): 'frame_elf_monitor_000000004' @ 0x0000602b8000
+	14 - Page(4 KiB): 'frame_elf_monitor_000000005' @ 0x0000602b9000
+	15 - Page(4 KiB): 'frame_ipcbuf_device_probe' @ 0x0000602ba000
+	16 - Page(4 KiB): 'frame_ipcbuf_monitor' @ 0x0000602bb000
+	17 - Page(4 KiB): 'frame_monitor_stack' @ 0x0000602bc000
+	18 - PageTable: 'pd_device_probe_vaddr_0x200000' @ 0x0000602bd000
+	19 - PageTable: 'pd_device_probe_vaddr_0xffffe00000' @ 0x0000602be000
+	20 - PageTable: 'pd_monitor_vaddr_0x200000' @ 0x0000602bf000
+	21 - PageTable: 'pd_monitor_vaddr_0xffffe00000' @ 0x0000602c0000
+	22 - PageTable: 'pt_device_probe_vaddr_0x200000' @ 0x0000602c1000
+	23 - PageTable: 'pt_device_probe_vaddr_0x4000000' @ 0x0000602c2000
+	24 - PageTable: 'pt_device_probe_vaddr_0xfffffff000' @ 0x0000602c3000
+	25 - PageTable: 'pt_monitor_vaddr_0x200000' @ 0x0000602c4000
+	26 - PageTable: 'pt_monitor_vaddr_0xffffffd000' @ 0x0000602c5000
+	27 - TCB: 'tcb_device_probe' @ 0x0000602c6000
+	28 - TCB: 'tcb_monitor' @ 0x0000602c7000
+	29 - CNode: 'cnode_device_probe_root' @ 0x0000602c8000
+	30 - SchedContext: 'sched_context_device_probe' @ 0x0000602c8800
+	31 - SchedContext: 'sched_context_monitor' @ 0x0000602c8900
+	32 - Notification: 'ntfn_device_probe' @ 0x0000602c8a00
+	33 - Reply: 'reply_device_probe' @ 0x0000602c8a40
+	34 - Reply: 'reply_monitor' @ 0x0000602c8a60
+	35 - Endpoint: 'ep_fault_monitor' @ 0x0000602c8a80
