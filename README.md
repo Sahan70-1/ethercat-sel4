@@ -8,7 +8,7 @@ University of Peradeniya | Department of Computer Engineering
 
 This research investigates the integration of an EtherCAT master with the seL4 microkernel, focusing on real-time communication, performance isolation, latency, and jitter.
 
-The proposed architecture uses the Simple Open EtherCAT Master (SOEM), the seL4 Device Driver Framework (sDDF), and isolated protection domains.
+The target architecture runs the Simple Open EtherCAT Master (SOEM) with a user-level network driver and isolated protection domains on seL4. sDDF is a candidate framework; the full driver implementation approach remains under review.
 
 ## Research Objectives
 
@@ -24,7 +24,7 @@ The proposed architecture uses the Simple Open EtherCAT Master (SOEM), the seL4 
 - seL4 Microkernel
 - EtherCAT
 - SOEM
-- seL4 Device Driver Framework (sDDF)
+- seL4 Device Driver Framework (sDDF), candidate framework
 - Microkit
 - C, Python
 - QEMU
@@ -38,6 +38,8 @@ The proposed architecture uses the Simple Open EtherCAT Master (SOEM), the seL4 
 - [Experiment 5A: SOEM network interface audit](docs/experiment-05a-soem-network-audit.md).
 - [Reproduce the 5A host checks](tests/05a-soem-interface/README.md).
 - [5B Linux transport implementation and tests](tests/05b-linux-transport/README.md).
+- [5C seL4 network driver and SOEM plan](docs/experiment-05c-sel4-network-driver.md).
+- [Review of the supplied EtherCAT robot-control paper](docs/paper-review-sygulla-ethercat-control.md).
 
 There are two experiment tracks. The EtherCAT track has local frame/WKC demos,
 Linux veth transmission and recorded SOEM TX with no slaves found. The seL4
@@ -52,8 +54,18 @@ milestone is complete for its tested Linux scope: three local suites pass on
 cloud and student WSL, adapted veth TX was captured, and the student verified
 synthetic-response RX over veth with payload 0x0002, WKC=2 and probe exit 0.
 See the [student evidence](results/05b-linux-transport/wsl-results.md).
-5C sDDF integration is future work, starting with standalone VirtIO-net TX/RX
-in QEMU before connecting SOEM.
+5C scope/literature review and student SDK checks are recorded. A basic Clang
+build/UART boot check passed in the cloud. After the first WSL boot check
+failed with an empty log, a [file-console diagnostic](results/05c-sel4-network-driver/README.md#student-wsl-diagnostic-boot-passed)
+booted the same image and confirmed kernel, monitor and UART PD startup.
+The updated UART runner now passes in cloud and student WSL. The next student
+step is the [read-only VirtIO device probe](tests/05c-sel4-network-driver/device-probe.md),
+whose cloud device-identification and negative-control checks are recorded.
+The proposed order is network-driver TX/RX in seL4/QEMU, then SOEM platform
+support and integration. Existing sDDF
+VirtIO-net is a candidate/reference; reuse versus a new driver implementation
+remains an explicit design decision. No network-driver runtime test is
+claimed yet.
 
 ## Project Team
 
@@ -69,7 +81,7 @@ in QEMU before connecting SOEM.
 
 Early-stage research and prototyping.
 
-Existing experiments cover seL4 protection-domain communication and virtual Ethernet transmission. The next integration work starts at SOEM’s OS-dependent network boundary.
+Existing experiments cover seL4 protection-domain communication, Linux virtual Ethernet transmission/reception and a fresh WSL seL4 boot. Current 5C work establishes network-device access before initialization, raw-frame TX/RX and SOEM integration.
 
 Recorded QEMU measurements and their limitations are available under `results/sel4/`; see the repository review for the validation performed here.
 

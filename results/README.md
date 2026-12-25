@@ -25,3 +25,16 @@ hardware or QEMU run. Keep future runs separate and record their environment.
   on cloud. Adapted veth TX and synthetic-response RX over veth passed on WSL;
   the probe checked payload 0x0002/WKC=2 and exited 0. This completes the
   tested Linux milestone; seL4/sDDF integration remains unrun.
+
+- EtherCAT experiment 5C: [student WSL environment inventory](05c-sel4-network-driver/README.md).
+  After the initial missing-tool inventory, the student reported QEMU 8.2.2,
+  Clang/LLD 18.1.3, DTC 1.7.0 and Python 3.12.3. The official Microkit 2.4.0
+  archive/files/host-tool help were checked separately in the cloud. Student
+  SDK verification then passed. A separate Clang build and boot of the
+  original UART demo passed in the cloud. The first student WSL boot check
+  failed with an empty log; the subsequent file-console diagnostic booted the
+  same image and showed all three startup markers. Both results are retained.
+  The updated runner then passed a fresh WSL build/boot with exit 0. The next
+  [device probe](05c-sel4-network-driver/device-probe.md) passed identification
+  and two negative controls in cloud; its WSL result is pending.
+  Network-driver TX/RX and SOEM remain unrun.
