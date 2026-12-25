@@ -1,0 +1,13 @@
+Output: /tmp/ethercat-05c-probe.7Xwazk
+SDK: /home/pasan/tools/microkit-sdk-2.4.0
+SDK version: 2.4.0
+Project HEAD: 109793dca4f5cb48b631db141249fe766993dca8
+PROBE_MODE: modern
+Linux x86_64
+Ubuntu clang version 18.1.3 (1ubuntu1)
+Ubuntu LLD 18.1.3 (compatible with GNU linkers)
+QEMU emulator version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1.20)
+0f2e58ea0a2c6922b96aa25b6d1906813becf3e6c3ac5bb2f276f011d856e457  tests/05c-sel4-network-driver/run_device_probe.sh
+d00108f3edd09991c5db2cf5d6240963adfa9cc89ee855ef757c3c80a34a3a22  /home/pasan/ethercat-sel4/tests/05c-sel4-network-driver/device_probe.c
+c5d1a1275515553500674ca1803c7c611a72844e6d1953db6833930e7865e660  /home/pasan/ethercat-sel4/tests/05c-sel4-network-driver/device_probe.system
+27b21590f35f1671fbde21768f723f0475905e345b9fe5d02f18d5ad986da3f7  /tmp/ethercat-05c-probe.7Xwazk/loader.img
