@@ -36,6 +36,10 @@ The proposed architecture uses the Simple Open EtherCAT Master (SOEM), the seL4 
 - E/21/328 — Rathnayake R.M.P.M.
 - E/21/353 — Sandeep Y.P.
 
+### seL4 experiments
+
+[Prabash Rathnayaka (@prabashmalhara)](https://github.com/prabashmalhara) implemented and ran the [seL4 experiments 00–06E](results/sel4/README.md) on ARM64 QEMU. The index links each experiment to its original commit and recorded results.
+
 ## Project Status
 
 Early-stage research and prototyping.
