@@ -48,8 +48,7 @@ PPC latency, notification latency and timer-jitter experiments. Their original
 READMEs and evidence remain in place. QEMU timing is not hardware timing.
 
 Experiment 5A is complete for its source-audit and host-check scope, with
-cloud validation and student WSL results recorded. No SOEM-to-sDDF port or
-physical slave communication is implemented yet. The first 5B Linux transport
+cloud validation and student WSL results recorded. The first 5B Linux transport
 milestone is complete for its tested Linux scope: three local suites pass on
 cloud and student WSL, adapted veth TX was captured, and the student verified
 synthetic-response RX over veth with payload 0x0002, WKC=2 and probe exit 0.
@@ -58,14 +57,7 @@ See the [student evidence](results/05b-linux-transport/wsl-results.md).
 build/UART boot check passed in the cloud. After the first WSL boot check
 failed with an empty log, a [file-console diagnostic](results/05c-sel4-network-driver/README.md#student-wsl-diagnostic-boot-passed)
 booted the same image and confirmed kernel, monitor and UART PD startup.
-The updated UART runner now passes in cloud and student WSL. The next student
-step is the [read-only VirtIO device probe](tests/05c-sel4-network-driver/device-probe.md),
-whose cloud device-identification and negative-control checks are recorded.
-The proposed order is network-driver TX/RX in seL4/QEMU, then SOEM platform
-support and integration. Existing sDDF
-VirtIO-net is a candidate/reference; reuse versus a new driver implementation
-remains an explicit design decision. No network-driver runtime test is
-claimed yet.
+The updated UART runner now passes in cloud and student WSL. The [read-only VirtIO device probe](tests/05c-sel4-network-driver/device-probe.md) also passed in WSL.
 
 ## Project Team
 
@@ -81,7 +73,7 @@ claimed yet.
 
 Early-stage research and prototyping.
 
-Existing experiments cover seL4 protection-domain communication, Linux virtual Ethernet transmission/reception and a fresh WSL seL4 boot. Current 5C work establishes network-device access before initialization, raw-frame TX/RX and SOEM integration.
+On ARM64 QEMU, SOEM used sDDF to read AL Status from a simulated responder. [All 100 sequential broadcast reads passed](results/sel4/06-networking/soem-brd-index-repeat/verification.txt). The [Raspberry Pi 4B image](tests/sel4/07-rpi4b-8gb-boot/README.md) built in WSL. Hardware boot, physical slave communication and cyclic timing measurements remain pending.
 
 Recorded QEMU measurements and their limitations are available under `results/sel4/`; see the repository review for the validation performed here.
 
