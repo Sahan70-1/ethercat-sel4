@@ -1,0 +1,12 @@
+SOEM index rejection and sequential BRDs | WSL2 QEMU ARM64
+Base 17ac065c937daf17e0919aef04312113d700f09c
+SOEM 49fc34923b973c17700592319159af22157350c9
+sDDF ae5086dff63f5a23785a26febe3d7fc8fe66c062
+Microkit 2.4.0 qemu_virt_aarch64 debug
+QEMU emulator version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1.18)
+Two-byte BRD, ADP 0, ADO 0x0130, single outstanding call, 2000000 us deadline
+Wrong index uses the 06E responder. Only the index differs from the expected reply.
+Repeated uses one persistent responder and 100 sequential calls in a single guest boot.
+wrong-index PASS: request=1 reply=2, ignored, wkc=-1, status=0xffff, elapsed_us=2002429, caller resumed
+repeated: requests=100 replies=100 passed=100 timed_out=0 failed=0
+The intentional wrong-index timeout is excluded from the repeated counts.

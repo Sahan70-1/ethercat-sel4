@@ -1,0 +1,26 @@
+SOEM BRD in seL4 | WSL2 / QEMU ARM64 | 2026-12-16
+Base 17ac065c937daf17e0919aef04312113d700f09c
+SOEM 49fc34923b973c17700592319159af22157350c9
+sDDF ae5086dff63f5a23785a26febe3d7fc8fe66c062
+acacia @ git+https://github.com/au-ts/microkit_acacia@ad9dad4d58b1491372d15325ed075ca9f5a85901
+lark==1.3.1
+pylibfdt==1.7.2.post2
+Linux 5.15.167.4-microsoft-standard-WSL2 x86_64 GNU/Linux
+QEMU emulator version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1.18)
+Ubuntu clang version 18.1.3 (1ubuntu1)
+Microkit 2.4.0 qemu_virt_aarch64 debug
+4b112711cfc5ad9ed850e2fd4d81729b405bf978d04f4a4ac186c65db5627a48  build/loader.img
+0000000000203ce0 T ecx_BRD
+00000000002039d0 T ecx_setupdatagram
+0000000000203020 T ecx_srconfirm
+Run 3 is included here. All three pairs used the same image.
+Run 1
+response PASS: one BRD, replies=1, wkc=1, status=0x0002, elapsed_us=221892, caller resumed
+timeout PASS: one BRD, replies=0, wkc=-1, status=0xffff, elapsed_us=2001631, caller resumed
+Run 2
+response PASS: one BRD, replies=1, wkc=1, status=0x0002, elapsed_us=142657, caller resumed
+timeout PASS: one BRD, replies=0, wkc=-1, status=0xffff, elapsed_us=2008020, caller resumed
+Run 3
+response PASS: one BRD, replies=1, wkc=1, status=0x0002, elapsed_us=50670, caller resumed
+timeout PASS: one BRD, replies=0, wkc=-1, status=0xffff, elapsed_us=2007195, caller resumed
+Timeout status 0xffff is the untouched caller sentinel. No reply was received.

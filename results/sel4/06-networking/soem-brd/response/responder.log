@@ -1,0 +1,6 @@
+ECAT_RESPONDER: listening on ecat-tap0
+ECAT_RESPONDER: BRD request received
+ECAT_RESPONDER: guest MAC = 12:49:53:d4:c4:17
+ECAT_RESPONDER: simulated response sent
+ECAT_RESPONDER: AL Status = 0x0002
+ECAT_RESPONDER: WKC = 1

@@ -1,0 +1,447 @@
+LDR|INFO: Setting all interrupts to Group 1
+LDR|INFO: GICv2 ITLinesNumber: 0x00000008
+LDR|INFO|CPU0: CurrentEL=EL2
+LDR|INFO|CPU0: Resetting CNTVOFF
+LDR|INFO: disabling MMU (if it was enabled)
+LDR|INFO: PSCI version is 1.1
+LDR|INFO: loader for seL4 starting
+LDR|INFO: flags:
+             seL4 configured as hypervisor
+LDR|INFO: kernel:      entry:   0x000000ffc0000000
+LDR|INFO: root server: physmem: 0x0000000060258000 -- 0x00000000605bb000
+LDR|INFO:              virtmem: 0x0000000000200000 -- 0x0000000000563000
+LDR|INFO:              entry  : 0x0000000000222778
+LDR|INFO: region: 0x00000000   addr: 0x0000000060000000   size: 0x0000000000258000   offset: 0x0000000000000000   type: 0x0000000000000001
+LDR|INFO: region: 0x00000001   addr: 0x0000000060258000   size: 0x000000000000aa08   offset: 0x0000000000258000   type: 0x0000000000000001
+LDR|INFO: region: 0x00000002   addr: 0x0000000060272a08   size: 0x0000000000014818   offset: 0x0000000000262a08   type: 0x0000000000000001
+LDR|INFO: region: 0x00000003   addr: 0x0000000060297220   size: 0x0000000000010080   offset: 0x0000000000277220   type: 0x0000000000000001
+LDR|INFO: region: 0x00000004   addr: 0x00000000602a8000   size: 0x000000000006ed10   offset: 0x00000000002872a0   type: 0x0000000000000001
+LDR|INFO: region: 0x00000005   addr: 0x0000000060317000   size: 0x00000000002a2000   offset: 0x00000000002f5fb0   type: 0x0000000000000001
+LDR|INFO: region: 0x00000006   addr: 0x00000000605ba000   size: 0x00000000000001f8   offset: 0x0000000000597fb0   type: 0x0000000000000001
+LDR|INFO: copying region 0x00000000
+LDR|INFO: copying region 0x00000001
+LDR|INFO: copying region 0x00000002
+LDR|INFO: copying region 0x00000003
+LDR|INFO: copying region 0x00000004
+LDR|INFO: copying region 0x00000005
+LDR|INFO: copying region 0x00000006
+LDR|INFO|CPU0: active CPUs to start: 0x00000001
+LDR|INFO|CPU0: enabling MMU
+LDR|INFO|CPU0: CurrentEL=EL2
+LDR|INFO|CPU0: Resetting CNTVOFF
+LDR|INFO|CPU0: enabling MMU
+LDR|INFO|CPU0: jumping to kernel
+Bootstrapping kernel
+Available phys memory regions: 1
+  [60000000..c0000000)
+Reserved virt address space regions: 2
+  [8060000000..8060258000)
+  [8060258000..80605bb000)
+Booting all finished, dropped to user space
+INFO  [sel4_capdl_initializer::initialize] Starting CapDL initializer
+INFO  [sel4_capdl_initializer::initialize] Starting threads
+MON|INFO: Microkit Monitor started!
+MON|INFO: PD 'timer_driver' is now passive!
+BENCH|LOG: Bench running in debug mode, no access to counters
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=760792
+SOEM: response validated
+SOEM: seq=1 index=1
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=2051
+SOEM: response validated
+SOEM: seq=2 index=2
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=1227
+SOEM: response validated
+SOEM: seq=3 index=3
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=908
+SOEM: response validated
+SOEM: seq=4 index=4
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=809
+SOEM: response validated
+SOEM: seq=5 index=5
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=800
+SOEM: response validated
+SOEM: seq=6 index=6
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=785
+SOEM: response validated
+SOEM: seq=7 index=7
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=762
+SOEM: response validated
+SOEM: seq=8 index=8
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=792
+SOEM: response validated
+SOEM: seq=9 index=9
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=781
+SOEM: response validated
+SOEM: seq=10 index=10
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=758
+SOEM: response validated
+SOEM: seq=11 index=11
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=1964
+SOEM: response validated
+SOEM: seq=12 index=12
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=1294
+SOEM: response validated
+SOEM: seq=13 index=13
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=1091
+SOEM: response validated
+SOEM: seq=14 index=14
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=804
+SOEM: response validated
+SOEM: seq=15 index=15
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=805
+SOEM: response validated
+SOEM: seq=16 index=0
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=816
+SOEM: response validated
+SOEM: seq=17 index=1
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=887
+SOEM: response validated
+SOEM: seq=18 index=2
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=1159
+SOEM: response validated
+SOEM: seq=19 index=3
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=809
+SOEM: response validated
+SOEM: seq=20 index=4
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=865
+SOEM: response validated
+SOEM: seq=21 index=5
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=778
+SOEM: response validated
+SOEM: seq=22 index=6
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=738
+SOEM: response validated
+SOEM: seq=23 index=7
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=799
+SOEM: response validated
+SOEM: seq=24 index=8
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=775
+SOEM: response validated
+SOEM: seq=25 index=9
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=383
+SOEM: response validated
+SOEM: seq=26 index=10
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=1453
+SOEM: response validated
+SOEM: seq=27 index=11
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=744
+SOEM: response validated
+SOEM: seq=28 index=12
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=766
+SOEM: response validated
+SOEM: seq=29 index=13
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=748
+SOEM: response validated
+SOEM: seq=30 index=14
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=763
+SOEM: response validated
+SOEM: seq=31 index=15
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=1438
+SOEM: response validated
+SOEM: seq=32 index=0
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=612
+SOEM: response validated
+SOEM: seq=33 index=1
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=924
+SOEM: response validated
+SOEM: seq=34 index=2
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=845
+SOEM: response validated
+SOEM: seq=35 index=3
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=1217
+SOEM: response validated
+SOEM: seq=36 index=4
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=847
+SOEM: response validated
+SOEM: seq=37 index=5
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=711
+SOEM: response validated
+SOEM: seq=38 index=6
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=815
+SOEM: response validated
+SOEM: seq=39 index=7
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=1744
+SOEM: response validated
+SOEM: seq=40 index=8
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=1958
+SOEM: response validated
+SOEM: seq=41 index=9
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=829
+SOEM: response validated
+SOEM: seq=42 index=10
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=835
+SOEM: response validated
+SOEM: seq=43 index=11
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=803
+SOEM: response validated
+SOEM: seq=44 index=12
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=768
+SOEM: response validated
+SOEM: seq=45 index=13
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=785
+SOEM: response validated
+SOEM: seq=46 index=14
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=768
+SOEM: response validated
+SOEM: seq=47 index=15
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=840
+SOEM: response validated
+SOEM: seq=48 index=0
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=787
+SOEM: response validated
+SOEM: seq=49 index=1
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=1149
+SOEM: response validated
+SOEM: seq=50 index=2
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=1073
+SOEM: response validated
+SOEM: seq=51 index=3
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=944
+SOEM: response validated
+SOEM: seq=52 index=4
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=1182
+SOEM: response validated
+SOEM: seq=53 index=5
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=966
+SOEM: response validated
+SOEM: seq=54 index=6
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=1558
+SOEM: response validated
+SOEM: seq=55 index=7
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=1536
+SOEM: response validated
+SOEM: seq=56 index=8
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=825
+SOEM: response validated
+SOEM: seq=57 index=9
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=778
+SOEM: response validated
+SOEM: seq=58 index=10
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=777
+SOEM: response validated
+SOEM: seq=59 index=11
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=1022
+SOEM: response validated
+SOEM: seq=60 index=12
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=763
+SOEM: response validated
+SOEM: seq=61 index=13
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=775
+SOEM: response validated
+SOEM: seq=62 index=14
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=762
+SOEM: response validated
+SOEM: seq=63 index=15
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=779
+SOEM: response validated
+SOEM: seq=64 index=0
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=767
+SOEM: response validated
+SOEM: seq=65 index=1
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=395
+SOEM: response validated
+SOEM: seq=66 index=2
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=773
+SOEM: response validated
+SOEM: seq=67 index=3
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=788
+SOEM: response validated
+SOEM: seq=68 index=4
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=811
+SOEM: response validated
+SOEM: seq=69 index=5
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=809
+SOEM: response validated
+SOEM: seq=70 index=6
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=926
+SOEM: response validated
+SOEM: seq=71 index=7
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=1799
+SOEM: response validated
+SOEM: seq=72 index=8
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=967
+SOEM: response validated
+SOEM: seq=73 index=9
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=802
+SOEM: response validated
+SOEM: seq=74 index=10
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=792
+SOEM: response validated
+SOEM: seq=75 index=11
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=815
+SOEM: response validated
+SOEM: seq=76 index=12
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=817
+SOEM: response validated
+SOEM: seq=77 index=13
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=792
+SOEM: response validated
+SOEM: seq=78 index=14
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=806
+SOEM: response validated
+SOEM: seq=79 index=15
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=781
+SOEM: response validated
+SOEM: seq=80 index=0
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=1224
+SOEM: response validated
+SOEM: seq=81 index=1
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=824
+SOEM: response validated
+SOEM: seq=82 index=2
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=785
+SOEM: response validated
+SOEM: seq=83 index=3
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=798
+SOEM: response validated
+SOEM: seq=84 index=4
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=1052
+SOEM: response validated
+SOEM: seq=85 index=5
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=1011
+SOEM: response validated
+SOEM: seq=86 index=6
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=747
+SOEM: response validated
+SOEM: seq=87 index=7
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=729
+SOEM: response validated
+SOEM: seq=88 index=8
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=715
+SOEM: response validated
+SOEM: seq=89 index=9
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=728
+SOEM: response validated
+SOEM: seq=90 index=10
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=748
+SOEM: response validated
+SOEM: seq=91 index=11
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=775
+SOEM: response validated
+SOEM: seq=92 index=12
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=739
+SOEM: response validated
+SOEM: seq=93 index=13
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=1030
+SOEM: response validated
+SOEM: seq=94 index=14
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=704
+SOEM: response validated
+SOEM: seq=95 index=15
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=803
+SOEM: response validated
+SOEM: seq=96 index=0
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=796
+SOEM: response validated
+SOEM: seq=97 index=1
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=759
+SOEM: response validated
+SOEM: seq=98 index=2
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=796
+SOEM: response validated
+SOEM: seq=99 index=3
+SOEM: ecx_BRD ADP=0 ADO=0x0130 bytes=2 timeout_us=2000000
+SOEM: returned wkc=1 status=0x0002 elapsed_us=790
+SOEM: response validated
+SOEM: seq=100 index=4
+SOEM: passed=100 timed_out=0 failed=0
+SOEM: caller resumed, transaction complete
